@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Скрытые места, целители и ответы на вопросы о мире Dark Souls.">
+    <title>Справочник Лордрана — Pandora</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body id="top">
+    <a class="skip-link" href="#main">К содержанию</a>
+    <header class="masthead wrap">
+        <a class="brand" href="index.html"><strong>PANDORA</strong><span> / DARK SOULS</span></a>
+        <nav class="desktop-nav" aria-label="Разделы сайта">
+            <a href="index.html">Главная</a>
+            <a href="route.html">Маршрут</a>
+            <a href="codex.html" aria-current="page">Справочник</a>
+            <a href="gallery.html">Галерея</a>
+        </nav>
+        <nav class="main-nav" aria-label="Меню разделов">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+                <span>Меню</span><span class="menu-icon" aria-hidden="true"></span>
+            </button>
+            <div class="menu-panel" id="site-menu" hidden>
+                <a href="index.html">Главная</a>
+                <a href="route.html">Маршрут</a>
+                <a href="codex.html" aria-current="page">Справочник</a>
+                <a href="gallery.html">Галерея</a>
+            </div>
+        </nav>
+    </header>
+    <main id="main">
+        <header class="page-hero">
+            <div class="wrap page-hero-grid">
+                <div>
+                    <a class="breadcrumb" href="index.html">← Главная</a>
+                    <h1>Справочник Лордрана</h1>
+                    <p>Куда ведут тайные проходы, кто усиливает флягу и как справиться с проклятием.</p>
+                </div>
+                <img class="page-image" src="images/new-londo.jpg" alt="Затопленные руины Нового Лондо">
+            </div>
+        </header>
+
+        <section class="section panel" id="places" aria-labelledby="places-title">
+            <div class="wrap">
+                <div class="section-heading">
+                    <h2 id="places-title">Локации и их секреты</h2>
+                    <p id="flip-help">Наведи курсор на карточку или нажми на неё, чтобы прочитать подсказку.</p>
+                </div>
+                <div class="place-grid">
+                    <article class="place" aria-labelledby="lake-title">
+                        <button class="flip-card" type="button" aria-expanded="false" aria-describedby="flip-help" aria-labelledby="lake-title" aria-controls="lake-back">
+                            <span class="flip-inner">
+                                <span class="flip-face flip-front">
+                                    <img src="images/stone-dragon.jpg" alt="" loading="lazy">
+                                    <span class="place-title" id="lake-title">Озеро Золы</span>
+                                </span>
+                                <span class="flip-face flip-back" id="lake-back" aria-hidden="true">
+                                    <span class="place-type">За Полостью</span>
+                                    <span>В полом дереве у болота спрятан спуск к озеру. На берегу обитает гидра, а в конце пути ждёт Каменный дракон.</span>
+                                </span>
+                            </span>
+                        </button>
+                    </article>
+                    <article class="place" aria-labelledby="parish-title">
+                        <button class="flip-card" type="button" aria-expanded="false" aria-describedby="flip-help" aria-labelledby="parish-title" aria-controls="parish-back">
+                            <span class="flip-inner">
+                                <span class="flip-face flip-front">
+                                    <img src="images/bell-gargoyle.jpg" alt="" loading="lazy">
+                                    <span class="place-title" id="parish-title">Уезд Нежити</span>
+                                </span>
+                                <span class="flip-face flip-back" id="parish-back" aria-hidden="true">
+                                    <span class="place-type">Церковь и её крыша</span>
+                                    <span>В человеческом облике перед туманом на крыше можно найти знак призыва Солера. У алтаря ищи лифт в Храм Огня.</span>
+                                </span>
+                            </span>
+                        </button>
+                    </article>
+                    <article class="place" aria-labelledby="city-title">
+                        <button class="flip-card" type="button" aria-expanded="false" aria-describedby="flip-help" aria-labelledby="city-title" aria-controls="city-back">
+                            <span class="flip-inner">
+                                <span class="flip-face flip-front">
+                                    <img src="images/new-londo.jpg" alt="" loading="lazy">
+                                    <span class="place-title" id="city-title">Новый Лондо</span>
+                                </span>
+                                <span class="flip-face flip-back" id="city-back" aria-hidden="true">
+                                    <span class="place-type">Под Храмом Огня</span>
+                                    <span>Временное проклятие позволяет ударить призраков обычным оружием. Чтобы спуститься к нижним улицам, нужно открыть шлюзы.</span>
+                                </span>
+                            </span>
+                        </button>
+                    </article>
+                </div>
+            </div>
+            <div class="wrap image-credit"><a href="https://vandal.elespanol.com/guias/guia-dark-souls-remastered-trucos-consejos-y-secretos/ruinas-de-nuevo-londo">Источник кадра Нового Лондо ↗</a></div>
+        </section>
+
+        <section class="section wrap" id="healers" aria-labelledby="healers-title">
+            <div class="section-heading">
+                <h2 id="healers-title">Целители Лордрана</h2>
+                <p>Кто усиливает эстус, учит чудесам и помогает пережить проклятие.</p>
+            </div>
+            <div class="healer-grid">
+                <article class="healer-card">
+                    <p class="role">Храм Огня</p>
+                    <h3>Анастасия из Асторы</h3>
+                    <p>Под лестницей у костра Храма Огня есть решётка. За ней сидит Хранительница огня. Если принести ей душу Хранительницы, она усилит флягу с эстусом. После улучшения каждый глоток восстанавливает больше здоровья.</p>
+                    <p><a href="https://darksouls.wikidot.com/anastacia-of-astora">Об Анастасии ↗</a></p>
+                </article>
+                <article class="healer-card">
+                    <p class="role">Склеп Великанов</p>
+                    <h3>Рея из Торолунда</h3>
+                    <p>Жрица Белого Пути отправляется в Катакомбы со спутниками. Если спасти её в Склепе Великанов, позже её можно встретить у алтаря в Уезде Нежити. Среди её чудес есть «Великое лечение», которое восстанавливает здоровье за счёт веры героя.</p>
+                    <p><a href="https://darksouls.wikidot.com/rhea-of-thorolund">О Рее ↗</a></p>
+                </article>
+                <article class="healer-card">
+                    <p class="role">Святилище Олачиля</p>
+                    <h3>Элизабет</h3>
+                    <p>В дополнении герой встречает разумный гриб, который охраняет святилище. Элизабет просит помочь принцессе Заре. После победы над Манусом она даёт грибы, которые некоторое время восстанавливают здоровье постепенно.</p>
+                    <p><a href="https://darksouls.wikidot.com/elizabeth">Об Элизабет ↗</a></p>
+                </article>
+                <article class="healer-card">
+                    <p class="role">Колокольня в Уезде Нежити</p>
+                    <h3>Освальд из Карима</h3>
+                    <p>После первого звона Освальда можно найти у подножия колокольни. У него продаётся Камень очищения. Он снимает проклятие, которое можно получить, если задержаться в тумане василисков в Глубинах.</p>
+                    <p><a href="https://darksouls.wikidot.com/oswald-of-carim">Об Освальде ↗</a></p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section panel" id="faq" aria-labelledby="faq-title">
+            <div class="wrap faq-layout">
+                <div class="section-heading">
+                    <h2 id="faq-title">Частые вопросы</h2>
+                    <p>О кострах, колоколах и следующем шаге.</p>
+                </div>
+                <div class="faq-list">
+                    <details open>
+                        <summary>Зачем звонить в оба колокола?</summary>
+                        <p>Первый находится на крыше церкви Уезда Нежити, второй — за логовом Квилег. После звонка в оба колокола откроется путь в крепость Сена.</p>
+                    </details>
+                    <details>
+                        <summary>Как работает призыв Солера?</summary>
+                        <p>Верни человеческий облик у костра и ищи золотой знак перед ареной подходящего босса. Один из таких знаков находится перед боем с колокольными горгульями.</p>
+                    </details>
+                    <details>
+                        <summary>Можно ли вернуться в Храм Огня через церковь?</summary>
+                        <p>Да. Лифт рядом с алтарём церкви в Уезде Нежити доставит обратно в Храм Огня. Активируй его перед подъёмом на крышу, чтобы сократить следующий подход.</p>
+                    </details>
+                    <details>
+                        <summary>Когда открывается перемещение между кострами?</summary>
+                        <p>После получения Великой чаши у Гвиневер в Анор Лондо. Перемещаться можно к доступным для этой функции кострам.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <div><strong>PANDORA</strong><span>Саид Ибрагимов · КТ 4</span></div>
+            <a href="https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/">Dark Souls Remastered ↗</a>
+            <a href="https://darksouls.wikidot.com/">Справочник Dark Souls ↗</a>
+            <a href="#top">Наверх ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
