@@ -1,0 +1,20 @@
+name: Import KT4 Git history
+on:
+  push:
+    branches: [bootstrap]
+    paths: [kt4-history.bundle]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.ref == 'refs/heads/bootstrap'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and import both branches
+        run: |
+          git bundle verify kt4-history.bundle
+          git fetch ./kt4-history.bundle refs/heads/main:refs/heads/main 'refs/heads/КТ:refs/heads/КТ'
+          git merge-base --is-ancestor 'КТ' main
+          git push --atomic origin refs/heads/main 'refs/heads/КТ'
