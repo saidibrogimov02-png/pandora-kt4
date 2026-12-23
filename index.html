@@ -3,13 +3,119 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Pandora — путеводитель по Лордрану</title>
+    <meta name="description" content="Путеводитель по Dark Souls. Маршрут, справочник и галерея.">
+    <title>Путь через Лордран — Pandora</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
-<body>
-    <main>
-        <h1>Pandora</h1>
-        <p>Путеводитель по миру Dark Souls.</p>
+<body id="top">
+    <a class="skip-link" href="#main">К содержанию</a>
+    <header class="masthead wrap">
+        <a class="brand" href="index.html"><strong>PANDORA</strong><span> / DARK SOULS</span></a>
+        <nav class="desktop-nav" aria-label="Разделы сайта">
+            <a href="index.html" aria-current="page">Главная</a>
+            <a href="route.html">Маршрут</a>
+            <a href="codex.html">Справочник</a>
+            <a href="gallery.html">Галерея</a>
+        </nav>
+        <nav class="main-nav" aria-label="Меню разделов">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+                <span>Меню</span><span class="menu-icon" aria-hidden="true"></span>
+            </button>
+            <div class="menu-panel" id="site-menu" hidden>
+                <a href="index.html" aria-current="page">Главная</a>
+                <a href="route.html">Маршрут</a>
+                <a href="codex.html">Справочник</a>
+                <a href="gallery.html">Галерея</a>
+            </div>
+        </nav>
+    </header>
+    <main id="main">
+        <section class="hero" aria-labelledby="page-title">
+            <div class="hero-layout wrap">
+                <div class="hero-content">
+                    <a class="hero-source" href="https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/">DARK SOULS REMASTERED ↗</a>
+                    <h1 id="page-title">Путь через<br>Лордран</h1>
+                    <p>От первого костра до города богов. Где искать короткие пути, на кого можно положиться и что взять с собой.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="route.html">Начать маршрут ↓</a>
+                        <a class="hero-link" href="gallery.html">Смотреть галерею →</a>
+                    </div>
+                </div>
+                <figure class="hero-figure">
+                    <div class="hero-image">
+                        <img src="images/dark-souls-banner.jpg" alt="Рыцарь стоит над костром среди руин" fetchpriority="high">
+                    </div>
+                    <figcaption><span>Костёр среди руин</span><span>Лордран</span></figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section class="section wrap" aria-labelledby="guide-title">
+            <div class="section-heading">
+                <h2 id="guide-title">Путеводитель по Лордрану</h2>
+                <p>Выбери раздел, чтобы собрать припасы, узнать больше о мире или открыть галерею.</p>
+            </div>
+            <div class="guide-cards">
+                <a class="guide-card" href="route.html">
+                    <img src="images/bell-gargoyle.jpg" alt="" loading="lazy">
+                    <div>
+                        <h3>Маршрут</h3>
+                        <p>Два колокола, дорога в Анор Лондо и калькулятор припасов.</p>
+                        <span>Открыть маршрут →</span>
+                    </div>
+                </a>
+                <a class="guide-card" href="codex.html">
+                    <img src="images/new-londo.jpg" alt="" loading="lazy">
+                    <div>
+                        <h3>Справочник</h3>
+                        <p>Скрытые места, целители и ответы на частые вопросы.</p>
+                        <span>Читать справочник →</span>
+                    </div>
+                </a>
+                <a class="guide-card" href="gallery.html">
+                    <img src="images/stone-dragon.jpg" alt="" loading="lazy">
+                    <div>
+                        <h3>Галерея</h3>
+                        <p>Кадры игры, трейлер и три видео с прохождением.</p>
+                        <span>Смотреть галерею →</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="section wrap supply-layout" id="feedback" aria-labelledby="feedback-title">
+            <div class="section-heading">
+                <h2 id="feedback-title">Обратная связь</h2>
+                <p>Какую локацию или персонажа добавить в путеводитель?</p>
+            </div>
+            <form class="form-box" id="feedback-form">
+                <div class="form-row">
+                    <label for="visitor-name">Имя
+                        <input id="visitor-name" name="name" type="text" autocomplete="name" maxlength="80" required>
+                    </label>
+                    <label for="visitor-email">Email
+                        <input id="visitor-email" name="email" type="email" autocomplete="email" required>
+                    </label>
+                </div>
+                <label for="visitor-message">Комментарий
+                    <textarea id="visitor-message" name="message" rows="3" maxlength="800"></textarea>
+                </label>
+                <div class="form-actions">
+                    <button class="button button-primary" type="submit">Готово</button>
+                    <span class="form-note">Демо-форма. Данные проверяются в браузере.</span>
+                </div>
+                <p class="form-status" id="feedback-status" role="status"></p>
+            </form>
+        </section>
     </main>
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <div><strong>PANDORA</strong><span>Саид Ибрагимов · КТ 4</span></div>
+            <a href="https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/">Dark Souls Remastered ↗</a>
+            <a href="https://darksouls.wikidot.com/">Справочник Dark Souls ↗</a>
+            <a href="#top">Наверх ↑</a>
+        </div>
+    </footer>
 </body>
 </html>

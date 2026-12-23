@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Кадры Dark Souls, трейлер и видео с прохождением.">
+    <title>Галерея Лордрана — Pandora</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body id="top">
+    <a class="skip-link" href="#main">К содержанию</a>
+    <header class="masthead wrap">
+        <a class="brand" href="index.html"><strong>PANDORA</strong><span> / DARK SOULS</span></a>
+        <nav class="desktop-nav" aria-label="Разделы сайта">
+            <a href="index.html">Главная</a>
+            <a href="route.html">Маршрут</a>
+            <a href="codex.html">Справочник</a>
+            <a href="gallery.html" aria-current="page">Галерея</a>
+        </nav>
+        <nav class="main-nav" aria-label="Меню разделов">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+                <span>Меню</span><span class="menu-icon" aria-hidden="true"></span>
+            </button>
+            <div class="menu-panel" id="site-menu" hidden>
+                <a href="index.html">Главная</a>
+                <a href="route.html">Маршрут</a>
+                <a href="codex.html">Справочник</a>
+                <a href="gallery.html" aria-current="page">Галерея</a>
+            </div>
+        </nav>
+    </header>
+    <main id="main">
+        <header class="page-hero">
+            <div class="wrap page-hero-grid">
+                <div>
+                    <a class="breadcrumb" href="index.html">← Главная</a>
+                    <h1>Галерея Лордрана</h1>
+                    <p>Кадры игры, короткий трейлер и прохождения ключевых этапов.</p>
+                </div>
+            </div>
+        </header>
+
+        <section class="section wrap" id="gallery" aria-labelledby="gallery-title">
+            <div class="section-heading">
+                <h2 id="gallery-title">Кадры из Лордрана</h2>
+            </div>
+            <div class="gallery" aria-label="Карусель кадров">
+                <figure class="slide">
+                    <img src="images/dark-souls-banner.jpg" alt="Рыцарь у костра посреди заросших руин" loading="lazy">
+                    <figcaption>Костёр среди руин <a href="https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/">Steam ↗</a></figcaption>
+                </figure>
+                <figure class="slide" hidden>
+                    <img src="images/bell-gargoyle.jpg" alt="Колокольная горгулья с алебардой на крыше" loading="lazy">
+                    <figcaption>Горгулья у первого колокола <a href="https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/">Steam ↗</a></figcaption>
+                </figure>
+                <figure class="slide" hidden>
+                    <img src="images/stone-dragon.jpg" alt="Каменный дракон за костром на берегу Озера Золы" loading="lazy">
+                    <figcaption>Каменный дракон на Озере Золы <a href="https://blog.automaton2000.com/2017/05/dark-souls-1-photo-tour.html">Источник ↗</a></figcaption>
+                </figure>
+                <div class="gallery-controls">
+                    <button class="button button-outline" type="button" id="prev-slide">← Назад</button>
+                    <span id="slide-count" aria-live="polite">1 / 3</span>
+                    <button class="button button-outline" type="button" id="next-slide">Вперёд →</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="vibe" aria-labelledby="vibe-title">
+            <div class="wrap vibe-inner">
+                <div>
+                    <h2 id="vibe-title">Пока горит огонь</h2>
+                    <p>У костра можно перевести дух. За его светом снова ждёт дорога — через глухие склепы, пустые церкви и мосты Анор Лондо.</p>
+                </div>
+                <video controls playsinline preload="none" poster="images/dark-souls-banner.jpg" aria-label="Короткий трейлер Dark Souls Remastered">
+                    <source src="media/dark-souls-trailer.mp4" type="video/mp4">
+                </video>
+            </div>
+        </section>
+
+        <section class="section panel" aria-labelledby="walkthroughs-title">
+            <div class="wrap">
+                <div class="section-heading">
+                    <h2 id="walkthroughs-title">Видео с прохождением</h2>
+                    <p>Три части прохождения FightinCowboy. Ссылки открывают ролики на YouTube.</p>
+                </div>
+                <ol class="steps walkthroughs">
+                    <li>
+                        <span class="step-number">Часть 1</span>
+                        <h3><a href="https://www.youtube.com/watch?v=6u2w7kzmweU">Храм Огня ↗</a></h3>
+                        <p>Первые шаги и дорога из Прибежища нежити к Храму Огня.</p>
+                    </li>
+                    <li>
+                        <span class="step-number">Часть 15</span>
+                        <h3><a href="https://www.youtube.com/watch?v=vy2_oVqrkzE">Анор Лондо ↗</a></h3>
+                        <p>Путь по галереям и крышам города богов.</p>
+                    </li>
+                    <li>
+                        <span class="step-number">Часть 22</span>
+                        <h3><a href="https://www.youtube.com/watch?v=lvn9eAFyN3I">Новый Лондо ↗</a></h3>
+                        <p>Спуск в затопленные руины и бой с Четырьмя королями.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <div><strong>PANDORA</strong><span>Саид Ибрагимов · КТ 4</span></div>
+            <a href="https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/">Dark Souls Remastered ↗</a>
+            <a href="https://darksouls.wikidot.com/">Справочник Dark Souls ↗</a>
+            <a href="#top">Наверх ↑</a>
+        </div>
+    </footer>
+</body>
+</html>

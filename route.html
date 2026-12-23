@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Путь от Храма Огня до Анор Лондо и калькулятор припасов.">
+    <title>Маршрут по Лордрану — Pandora</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body id="top">
+    <a class="skip-link" href="#main">К содержанию</a>
+    <header class="masthead wrap">
+        <a class="brand" href="index.html"><strong>PANDORA</strong><span> / DARK SOULS</span></a>
+        <nav class="desktop-nav" aria-label="Разделы сайта">
+            <a href="index.html">Главная</a>
+            <a href="route.html" aria-current="page">Маршрут</a>
+            <a href="codex.html">Справочник</a>
+            <a href="gallery.html">Галерея</a>
+        </nav>
+        <nav class="main-nav" aria-label="Меню разделов">
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
+                <span>Меню</span><span class="menu-icon" aria-hidden="true"></span>
+            </button>
+            <div class="menu-panel" id="site-menu" hidden>
+                <a href="index.html">Главная</a>
+                <a href="route.html" aria-current="page">Маршрут</a>
+                <a href="codex.html">Справочник</a>
+                <a href="gallery.html">Галерея</a>
+            </div>
+        </nav>
+    </header>
+    <main id="main">
+        <header class="page-hero">
+            <div class="wrap page-hero-grid">
+                <div>
+                    <a class="breadcrumb" href="index.html">← Главная</a>
+                    <h1>Маршрут по Лордрану</h1>
+                    <p>Пройди мимо горгулий, спустись в Чумной город и найди путь в Анор Лондо.</p>
+                </div>
+                <img class="page-image" src="images/bell-gargoyle.jpg" alt="Колокольная горгулья на крыше церкви">
+            </div>
+        </header>
+
+        <section class="section wrap" id="route" aria-labelledby="route-title">
+            <div class="section-heading">
+                <h2 id="route-title">Три этапа пути</h2>
+                <p>Маршрут до Анор Лондо через оба Колокола Пробуждения.</p>
+            </div>
+            <ol class="steps">
+                <li>
+                    <span class="step-number" aria-hidden="true">01</span>
+                    <h3>Костёр в Храме Огня</h3>
+                    <p>Из Северного Прибежища путь ведёт в Храм Огня. Отсюда поднимайся через Город Нежити к церкви. На крыше колокол охраняют горгульи, а лифт из церкви возвращает прямо к костру.</p>
+                </li>
+                <li>
+                    <span class="step-number" aria-hidden="true">02</span>
+                    <h3>Колокол под болотом</h3>
+                    <p>Спустись в Чумной город и найди логово Квилег на краю ядовитого болота. Второй колокол ждёт за ареной. После него поднимутся ворота крепости Сена.</p>
+                </li>
+                <li>
+                    <span class="step-number" aria-hidden="true">03</span>
+                    <h3>Город богов</h3>
+                    <p>Миновав ловушки крепости и Железного голема, доберись до Анор Лондо. За Орнштейном и Смоугом находится зал Гвиневер, где герой получает Великую чашу.</p>
+                </li>
+            </ol>
+        </section>
+
+        <section class="section wrap supply-layout" id="supplies" aria-labelledby="supplies-title">
+            <div class="section-heading">
+                <h2 id="supplies-title">Посчитай припасы</h2>
+                <p>Введи количество и цену одного предмета в душах. Цена в примере условная, её можно поменять.</p>
+            </div>
+            <form class="form-box" id="calculator">
+                <div class="form-row">
+                    <label for="quantity">Количество
+                        <input id="quantity" name="quantity" type="number" min="1" max="999" step="1" value="5" required>
+                    </label>
+                    <label for="unit-price">Цена за единицу
+                        <input id="unit-price" name="unit-price" type="number" min="0" max="1000000" step="1" value="100" required>
+                    </label>
+                </div>
+                <div class="form-actions">
+                    <button class="button button-primary" type="submit">Рассчитать</button>
+                    <output id="total" for="quantity unit-price" aria-live="polite">Всего: —</output>
+                </div>
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap footer-inner">
+            <div><strong>PANDORA</strong><span>Саид Ибрагимов · КТ 4</span></div>
+            <a href="https://store.steampowered.com/app/570940/DARK_SOULS_REMASTERED/">Dark Souls Remastered ↗</a>
+            <a href="https://darksouls.wikidot.com/">Справочник Dark Souls ↗</a>
+            <a href="#top">Наверх ↑</a>
+        </div>
+    </footer>
+</body>
+</html>
