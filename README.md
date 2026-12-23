@@ -17,4 +17,4 @@
 
 ## Публикация
 
-Публичная ссылка GitHub Pages появится после публикации репозитория.
+[Открыть сайт на GitHub Pages](https://saidibrogimov02-png.github.io/pandora-kt4/)
